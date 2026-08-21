@@ -1,5 +1,3 @@
-# **Propuesta OverZone** 
-
 ![alt](https://github.com/FacuScardaoni/OverZoneScardaoni/blob/main/imagenes%20wiki/Logo%20et35.jpeg)
 **Fecha: 01/07/26** 
 
